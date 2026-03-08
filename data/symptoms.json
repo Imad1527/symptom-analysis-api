@@ -1,0 +1,44 @@
+{
+  "cardiology": [
+    "chest pain",
+    "heart palpitations",
+    "shortness of breath",
+    "tightness in chest",
+    "pain in left arm with chest discomfort"
+  ],
+  "neurology": [
+    "severe headache",
+    "dizziness",
+    "loss of balance",
+    "numbness in arms",
+    "difficulty speaking"
+  ],
+  "dermatology": [
+    "skin rash",
+    "itchy skin",
+    "red spots on skin",
+    "acne on face",
+    "dry skin patches"
+  ],
+  "gastroenterology": [
+    "stomach pain",
+    "nausea and vomiting",
+    "acid reflux",
+    "abdominal cramps",
+    "diarrhea"
+  ],
+  "orthopedics": [
+    "knee pain",
+    "joint stiffness",
+    "back pain",
+    "shoulder pain",
+    "swollen joints"
+  ],
+  "pulmonology": [
+    "difficulty breathing",
+    "persistent cough",
+    "wheezing",
+    "chest congestion",
+    "shortness of breath while breathing"
+  ]
+}
